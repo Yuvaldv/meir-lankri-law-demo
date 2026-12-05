@@ -1,0 +1,34 @@
+/* Meir Lankri · the tangle becomes a line */
+:root {
+  --bg: #faf7f2; --fg: #10292b; --muted: #5c6b6b; --line: rgba(16, 41, 43, .14);
+  --accent: #0e4a4f; --on-accent: #fff; --brass: #b08a4a;
+  --display: "David Libre", serif; --display-weight: 500; --text: "Assistant", system-ui, sans-serif;
+  --radius: 2px; --radius-lg: 2px; --map-filter: grayscale(.8) sepia(.15);
+}
+.brand { font-weight: 700; font-size: 22px; }
+.brand small { font-family: var(--text); font-size: 13px; color: var(--muted); margin-right: 4px; }
+
+.hero { height: 240vh; }
+.hero__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; padding: max(110px, 14svh) var(--pad) 46px; }
+.hero h1 { font-family: var(--display); font-weight: 500; font-size: clamp(40px, 5.4vw, 88px); line-height: 1.1; max-width: 17ch; }
+.hero__copy p { margin-top: 20px; font-size: clamp(17px, 1.5vw, 21px); color: var(--muted); max-width: 46ch; }
+.thread { width: calc(100% + 2 * var(--pad)); margin: 0 calc(-1 * var(--pad)); height: 100%; min-height: 140px; overflow: visible; }
+.thread path { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.thread circle { fill: var(--brass); }
+.hero__cta { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.hero__cta span { color: var(--muted); font-size: 15px; }
+
+.approach { background: var(--accent); color: var(--bg); --muted: #b9cfcf; --line: rgba(250,247,242,.18); }
+.approach__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 56px; }
+.approach article { border-top: 1px solid var(--line); padding-top: 22px; }
+.approach h3 { font-family: var(--display); font-weight: 500; font-size: clamp(26px, 2.4vw, 34px); }
+.approach p { color: var(--muted); margin-top: 8px; }
+
+.reviews .quote blockquote { font-size: clamp(24px, 2.4vw, 34px); }
+.reviews .quote { border-right: 2px solid var(--brass); padding-right: 24px; }
+.contact__phone { display: inline-block; margin-top: 22px; font-family: var(--display); font-weight: 700; font-size: clamp(44px, 7vw, 100px); color: var(--accent); }
+.facts a { border-bottom: 1.5px solid currentColor; }
+
+@media (max-width: 860px) { .approach__grid { grid-template-columns: 1fr; gap: 26px; } }
+@media (max-width: 760px) { .hero { height: 200vh; } .hero h1 { font-size: 9.6vw; } .hero__copy p { font-size: 16px; } .hero__stage { padding-bottom: 80px; } }
+@media (prefers-reduced-motion: reduce) { .hero { height: auto; } .hero__stage { position: relative; min-height: 100svh; } }
