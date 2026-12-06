@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>מאיר לנקרי | משרד עורכי דין באשדוד</title>
-  <meta name="description" content="מאיר לנקרי, משרד עורכי דין באשדוד, הבנים 14 (קניון סימול). יחס אישי והסבר ברור לאורך כל הדרך. 5.0 בגוגל מ-29 ביקורות." />
+  <meta name="description" content="מאיר לנקרי, משרד עורכי דין באשדוד, הבנים 14 (קניון סימול). יחס אישי, הסבר ברור ועדכון בכל שלב. 5.0 בגוגל מ-29 ביקורות." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#faf7f2" />
   <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" />
@@ -12,10 +12,13 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@400;500;700&family=Assistant:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@400;500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/lenis.css" />
   <link rel="stylesheet" href="css/base.css?v=1" />
-  <link rel="stylesheet" href="css/theme.css?v=1" />
+  <link rel="stylesheet" href="css/sections.css?v=1" />
+  <link rel="stylesheet" href="css/fx.css?v=1" />
+  <link rel="stylesheet" href="css/theme.css?v=2" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LegalService","name":"מאיר לנקרי משרד עורכי דין","telephone":"+972-50-887-6066",
@@ -26,14 +29,22 @@
   </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+  <a class="wa-fab" href="https://wa.me/972508876066" target="_blank" rel="noopener" aria-label="שליחת הודעה למשרד בוואטסאפ"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg><span>וואטסאפ</span></a>
   <a class="skip" href="#main">דילוג לתוכן</a>
+  <div class="progress" aria-hidden="true"></div>
   <header class="nav" data-nav>
     <a class="brand" href="#top" aria-label="מאיר לנקרי, לראש הדף">מאיר לנקרי <small>משרד עורכי דין</small></a>
     <nav class="nav__links" aria-label="ניווט ראשי">
-      <a href="#approach">איך עובדים</a><a href="#reviews">לקוחות</a><a href="#contact">הגעה ושעות</a>
+      <a href="#office">המשרד</a><a href="#clauses">איך עובדים</a><a href="#second">חוות דעת שנייה</a><a href="#reviews">לקוחות</a><a href="#faq">שאלות</a><a href="#contact">הגעה</a>
     </nav>
     <a class="nav__call" href="tel:+972508876066"><bdi dir="ltr">050-887-6066</bdi></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="תפריט" data-burger><i></i><i></i></button>
   </header>
+  <div class="mmenu" id="mmenu" data-mmenu>
+    <a href="#office">המשרד</a><a href="#clauses">איך עובדים</a><a href="#second">חוות דעת שנייה</a><a href="#reviews">לקוחות</a><a href="#faq">שאלות</a><a href="#contact">הגעה</a>
+    <p><a href="tel:+972508876066"><bdi dir="ltr">050-887-6066</bdi></a></p>
+  </div>
 
   <main id="main">
     <section class="hero" id="top" data-hero aria-labelledby="hero-title">
@@ -47,44 +58,188 @@
           <circle data-dot r="9" cx="0" cy="200" />
         </svg>
         <div class="hero__cta">
-          <a class="btn btn--solid" href="tel:+972508876066">לקביעת פגישה</a>
+          <a class="btn btn--solid" href="tel:+972508876066">לקביעת פגישה</a><a class="btn btn--wa" href="https://wa.me/972508876066" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a>
           <span>5.0 בגוגל, מ-29 ביקורות</span>
         </div>
       </div>
     </section>
 
-    <section class="section approach" id="approach" aria-labelledby="approach-title">
-      <h2 id="approach-title" class="h2 reveal">איך עובדים במשרד</h2>
-      <div class="approach__grid">
-        <article class="reveal"><h3>מקשיבים לכל הסיפור</h3><p>הפגישה הראשונה מוקדשת להבין מה קרה, מה כבר נעשה ומה חשוב לכם.</p></article>
-        <article class="reveal"><h3>מסבירים בשפה ברורה</h3><p>יודעים מה האפשרויות, מה הסיכונים ומה הצעד הבא, בלי ז׳רגון.</p></article>
-        <article class="reveal"><h3>זמינים לאורך הדרך</h3><p>שאלה באמצע התהליך מקבלת תשובה. לא נשארים לבד עם המסמכים.</p></article>
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>יחס אישי</span><i>§</i><span>הסבר ברור</span><i>§</i><span>עדכון בכל שלב</span><i>§</i><span>זמין לכל שאלה</span><i>§</i><span>הבנים 14, אשדוד</span><i>§</i>
+        <span>יחס אישי</span><i>§</i><span>הסבר ברור</span><i>§</i><span>עדכון בכל שלב</span><i>§</i><span>זמין לכל שאלה</span><i>§</i><span>הבנים 14, אשדוד</span><i>§</i>
+      </div>
+    </div>
+
+    <section class="section brief" aria-label="על המשרד במשפט אחד">
+      <p class="eyebrow reveal">תקציר</p>
+      <p class="brief__text" data-scrub>עניין משפטי מרגיש כמו קשר סבוך. התפקיד שלנו הוא לפרום אותו, חוט אחר חוט: להבין מה קרה, להסביר לכם מה האפשרויות, ולהוביל את התיק עד הסוף, כשאתם יודעים בכל רגע איפה הוא עומד.</p>
+    </section>
+
+    <dl class="stats" aria-label="במספרים">
+      <div><dt>דירוג בגוגל</dt><dd data-count="5.0">5.0</dd></div>
+      <div><dt>ביקורות, כולן חמישה כוכבים</dt><dd data-count="29">29</dd></div>
+      <div><dt>ימי קבלה בשבוע</dt><dd data-count="5">5</dd></div>
+      <div><dt>פתוח עד השעה</dt><dd>20:00</dd></div>
+    </dl>
+
+    <section class="section about" id="office" aria-labelledby="office-title">
+      <figure class="media about__media reveal curtain"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&h=1250&q=74" alt="עורך דין כותב מסמך על שולחן העבודה" loading="lazy" /></figure>
+      <div class="about__text">
+        <p class="eyebrow reveal">המשרד</p>
+        <h2 id="office-title" class="h2" data-split>עורך דין אחד, <mark class="hl">שמכיר את התיק שלכם.</mark></h2>
+        <p class="reveal">משרד עורכי הדין של מאיר לנקרי נמצא ברחוב הבנים 14 באשדוד, בתוך קניון סימול. מגיעים אליו עם בעיה משפטית, ולפעמים אחרי שכבר ניסו במקום אחר.</p>
+        <p class="reveal">מה שחוזר בביקורות: מאיר נכנס לעניינים מהר, מסביר בשפה ברורה, מעדכן בכל שלב, ונשאר זמין לשאלות עד שהתיק נסגר.</p>
+        <ul class="ticks reveal"><li>יחס אישי, אנושי וחם</li><li>הסבר ברור, בלי ז׳רגון</li><li>עדכון על כל שלב בטיפול</li><li>כניסה נגישה לכיסאות גלגלים</li></ul>
+        <div class="ctas reveal">
+          <a class="btn btn--solid" href="tel:+972508876066">לקביעת פגישה</a>
+          <a class="btn btn--wa" href="https://wa.me/972508876066" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a>
+        </div>
       </div>
     </section>
 
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <h2 id="reviews-title" class="h2 reveal">מה כותבים לקוחות</h2>
-      <div class="quotes">
-        <figure class="quote reveal"><blockquote>"שרות מהמעלה הראשונה! פנינו למאיר לאחר בעיה משפטית סבוכה שעורך דין אחר לא הצליח לקדם..."</blockquote><figcaption>Shlomi Koren, ביקורת בגוגל</figcaption></figure>
-        <figure class="quote reveal"><blockquote>"עו"ד מאיר לנקרי, מיקצועי, אדיב, איש ישר ואמין. יחס אישי, מסביר ברור, ונותן מענה לכל שאלה לאורך כל הדרך. ממליצה בחום."</blockquote><figcaption>Ruth Malka, ביקורת בגוגל</figcaption></figure>
+    <section class="section clauses" id="clauses" aria-labelledby="clauses-title">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">איך עובדים</p>
+          <h2 id="clauses-title" class="h2" data-split>ארבעה סעיפים, שכל לקוח מקבל.</h2>
+        </div>
+        <p class="lead reveal">לא כתבנו אותם בעצמנו. כל סעיף כאן מופיע שוב ושוב בביקורות של לקוחות בגוגל.</p>
       </div>
-      <a class="gmore reveal" href="https://www.google.com/maps/place/?q=place_id:ChIJsQpHwGKjAhURfTQafv--AbM" target="_blank" rel="noopener">לכל 29 הביקורות בגוגל</a>
+      <div class="stack files" data-stack>
+        <article class="stack__card file">
+          <span class="file__tab">סעיף 1</span>
+          <div class="file__text"><h3>מקשיבים לכל הסיפור.</h3><p>הפגישה הראשונה מוקדשת להבין מה קרה, מה כבר נעשה ומה חשוב לכם. רק אחר כך מדברים על צעדים.</p><q>תמיד היה קשוב וסבלני ועם חיוך.</q><cite>Lital Koren, בגוגל</cite></div>
+          <div class="file__img"><img src="https://images.unsplash.com/photo-1739285388427-d6f85d12a8fc?auto=format&fit=crop&w=1000&h=760&q=72" alt="שני אנשים משוחחים ליד שולחן משרדי" loading="lazy" /></div>
+        </article>
+        <article class="stack__card file">
+          <span class="file__tab">סעיף 2</span>
+          <div class="file__text"><h3>מסבירים בשפה ברורה.</h3><p>יודעים מה האפשרויות, מה הסיכונים ומה הצעד הבא. בלי מילים גבוהות ובלי להשאיר שאלות פתוחות.</p><q>יחס אישי, מסביר ברור, ונותן מענה לכל שאלה לאורך כל הדרך.</q><cite>Ruth Malka, בגוגל</cite></div>
+          <div class="file__img"><img src="https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1000&h=760&q=72" alt="שני אנשים עוברים יחד על מסמכים" loading="lazy" /></div>
+        </article>
+        <article class="stack__card file">
+          <span class="file__tab">סעיף 3</span>
+          <div class="file__text"><h3>מעדכנים בכל שלב.</h3><p>לא צריך לרדוף אחרי עורך הדין כדי לדעת מה קורה. כל התקדמות בתיק מגיעה אליכם.</p><q>עדכן אותנו על כל שלב בטיפול.</q><cite>Lital Koren, בגוגל</cite></div>
+          <div class="file__img"><img src="https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?auto=format&fit=crop&w=1000&h=760&q=72" alt="חתימה על מסמך בעט" loading="lazy" /></div>
+        </article>
+        <article class="stack__card file">
+          <span class="file__tab">סעיף 4</span>
+          <div class="file__text"><h3>זמינים עד הסוף.</h3><p>שאלה באמצע התהליך מקבלת תשובה. מלווים את התיק עד שהוא נסגר, ואתם חוזרים לשקט.</p><q>תמיד זמין לכל שאלה.</q><cite>עידית גוזלן, בגוגל</cite></div>
+          <div class="file__img"><img src="https://images.unsplash.com/photo-1759310610325-2c7cb621e5e3?auto=format&fit=crop&w=1000&h=760&q=72" alt="לחיצת יד מעל שולחן במשרד" loading="lazy" /></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section second" id="second" aria-labelledby="second-title">
+      <div class="second__grid">
+        <div class="second__text">
+          <p class="eyebrow reveal">חוות דעת שנייה</p>
+          <h2 id="second-title" class="h2" data-split>הגעתם אחרי עורך דין אחר?</h2>
+          <svg class="second__thread" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true" data-draw><path d="M598 30 C 540 4, 520 56, 470 30 S 400 2, 360 34 S 300 58, 260 26 S 200 6, 160 30 L 2 30" /></svg>
+          <p class="reveal">לא מעט לקוחות מגיעים למשרד אחרי שהתיק נתקע במקום אחר. מאיר עובר על מה שכבר נעשה, מסביר איפה הדברים עומדים, ומציע דרך להתקדם.</p>
+          <a class="btn btn--solid reveal" href="tel:+972508876066" data-magnetic>לשיחת היכרות</a>
+        </div>
+        <div class="second__quotes">
+          <figure class="pull reveal"><blockquote>פנינו למאיר לאחר <mark class="hl">בעיה משפטית סבוכה שעורך דין אחר לא הצליח לקדם.</mark> מאיר נכנס מיד לעניינים, והביא את התיק לסיום מוצלח במהירות שלא האמנו שהיא אפשרית.</blockquote><figcaption>Shlomi Koren, ביקורת בגוגל</figcaption></figure>
+          <figure class="pull reveal"><blockquote><mark class="hl">אחרי סבב עורכי דין שלא צלחו</mark> שמחתי להכיר את עו״ד לנקרי, שנתן לי מענה ושירות ברמה הכי גבוהה שיש.</blockquote><figcaption>ניב דנינו, ביקורת בגוגל</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-wrap" aria-labelledby="process-title">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">מהשיחה הראשונה</p>
+          <h2 id="process-title" class="h2" data-split>ועד סגירת התיק.</h2>
+        </div>
+        <p class="lead reveal">כך נראית הדרך במשרד, בקווים כלליים. כל תיק שונה, אבל אתם תמיד יודעים מה השלב הבא.</p>
+      </div>
+      <ol class="process">
+        <li class="reveal"><h3>שיחה ראשונה</h3><p>מתקשרים או שולחים הודעה, מספרים בקצרה מה קרה, וקובעים פגישה.</p></li>
+        <li class="reveal"><h3>פגישה במשרד</h3><p>עוברים יחד על הסיפור והמסמכים. מאיר מסביר מה הוא רואה ומה האפשרויות.</p></li>
+        <li class="reveal"><h3>תוכנית ברורה</h3><p>מחליטים יחד על הדרך, ויודעים מראש מה הצעדים הבאים.</p></li>
+        <li class="reveal"><h3>ליווי וייצוג</h3><p>מאיר מטפל בתיק ומייצג אתכם, ומעדכן על כל התקדמות עד הסיום.</p></li>
+      </ol>
+    </section>
+
+    <section class="ctaband zoomed" data-zoom aria-labelledby="mid-title">
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=2000&h=1200&q=72" alt="" loading="lazy" />
+      <p class="eyebrow reveal">מה לקוחות מקבלים בסוף</p>
+      <h2 id="mid-title" class="h2" data-split>את השקט הנפשי בחזרה.</h2>
+      <p class="reveal">״מאיר יצג אותנו והצליח לפתור לנו בעיה ולהחזיר לנו את השקט הנפשי.״ Lital Koren, בגוגל</p>
+    </section>
+
+    <section class="section reviews2" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews2__top">
+        <div class="score">
+          <span class="score__num" data-count="5.0">5.0</span>
+          <div class="score__meta">
+            <span class="stars" aria-label="5 מתוך 5 כוכבים">★★★★★</span>
+            <h2 id="reviews-title" class="h2" data-split>29 ביקורות בגוגל, כולן חמישה כוכבים.</h2>
+          </div>
+        </div>
+        <a class="gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJsQpHwGKjAhURfTQafv--AbM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>כל הביקורות בגוגל</a>
+      </div>
+      <div class="rgrid">
+        <figure class="rcard rcard--feature tilt reveal"><span class="stars">★★★★★</span><blockquote>מודים לעו״ד מאיר לנקרי ולצוות המשרד שלו על טיפול מסור ומקצועי בתיק משפטי שלנו. הגענו לעו״ד לנקרי שנתקלנו בבעיה משפטית ומהר מאוד הבנו שאנחנו בידיים טובות ומקצועיות. מאיר יצג אותנו והצליח לפתור לנו בעיה ולהחזיר לנו את השקט הנפשי, עדכן אותנו על כל שלב בטיפול, תמיד היה קשוב וסבלני ועם חיוך.</blockquote><figcaption class="rcard__who"><span class="rcard__av">L</span><span><strong lang="en">Lital Koren</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>שרות מהמעלה הראשונה! פנינו למאיר לאחר בעיה משפטית סבוכה שעורך דין אחר לא הצליח לקדם, מאיר נכנס מיד לעניינים, קידם את הטיפול על הצד הטוב ביותר שיכולנו לקוות והביא את התיק לסיום מוצלח. ממליץ בחום רב מנסיון אישי.</blockquote><figcaption class="rcard__who"><span class="rcard__av">S</span><span><strong lang="en">Shlomi Koren</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עו״ד מאיר לנקרי, מיקצועי, אדיב, איש ישר ואמין. יחס אישי, מסביר ברור, ונותן מענה לכל שאלה לאורך כל הדרך. ממליצה בחום.</blockquote><figcaption class="rcard__who"><span class="rcard__av">R</span><span><strong lang="en">Ruth Malka</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עורך דין אחד יחיד ומיוחד. שרות טוב ואמין ויחסי אנוש ברמה גבוהה, מיקצועי, תוצאות טובות. בקיצור אלוף, אין מחליף לעורך דין מאיר לנקרי.</blockquote><figcaption class="rcard__who"><span class="rcard__av">י</span><span><strong>יהודית פרץ</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>אחרי סבב עורכי דין שלא צלחו, שמחתי להכיר את עו״ד לנקרי שנתן לי מענה ושירות ברמה הכי גבוהה שיש. ממליץ לכולם! מבסוט עד השמיים!</blockquote><figcaption class="rcard__who"><span class="rcard__av">נ</span><span><strong>ניב דנינו</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>שירות מעולה, מקצועי, אמין ואדיב. תמיד זמין לכל שאלה. ממליצה בחום רק עורך דין מאיר לנקרי.</blockquote><figcaption class="rcard__who"><span class="rcard__av">ע</span><span><strong>עידית גוזלן</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>מקצועי ואמין, מומלץ בחום.</blockquote><figcaption class="rcard__who"><span class="rcard__av">Y</span><span><strong lang="en">Yoav Lapidot</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq__head">
+        <p class="eyebrow reveal">שאלות</p>
+        <h2 id="faq-title" class="h2" data-split>לפני הפגישה הראשונה.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="reveal" open><summary>איך קובעים פגישה?</summary><div><p>מתקשרים ל-<bdi dir="ltr">050-887-6066</bdi> או שולחים הודעה בוואטסאפ, מספרים בקצרה במה מדובר, ומתאמים מועד.</p></div></details>
+        <details class="reveal"><summary>מה כדאי להביא לפגישה?</summary><div><p>כל מסמך שקשור לעניין: מכתבים, חוזים, החלטות או התכתבויות. אם יש ספק, מביאים. עדיף שיהיה ולא יידרש.</p></div></details>
+        <details class="reveal"><summary>כבר יש לי עורך דין, והתיק לא מתקדם. אפשר לפנות?</summary><div><p>כן. לא מעט לקוחות מגיעים למשרד אחרי ניסיון במקום אחר. בפגישה עוברים על מה שכבר נעשה, ומסבירים מה אפשר לעשות מכאן.</p></div></details>
+        <details class="reveal"><summary>אדע מה קורה בתיק לאורך הדרך?</summary><div><p>כן. לקוחות כותבים שמאיר מעדכן על כל שלב בטיפול, וזמין לשאלות גם באמצע התהליך.</p></div></details>
+        <details class="reveal"><summary>איפה המשרד, והאם הוא נגיש?</summary><div><p>ברחוב הבנים 14 באשדוד, בתוך קניון סימול. יש כניסה נגישה לכיסאות גלגלים.</p></div></details>
+        <details class="reveal"><summary>מה שעות הקבלה?</summary><div><p>ראשון, שני, רביעי וחמישי 8:30 עד 20:00. שלישי 8:30 עד 19:30. שישי ושבת סגור.</p></div></details>
+      </div>
+    </section>
+
+    <section class="ctaband" data-zoom aria-labelledby="cta-title">
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&h=1200&q=72" alt="" loading="lazy" />
+      <p class="eyebrow reveal">עניין משפטי שמטריד אתכם?</p>
+      <h2 id="cta-title" class="h2" data-split>שיחה אחת, ויש מי שעושה סדר.</h2>
+      <p class="reveal">משרד עורכי דין באשדוד, עם יחס אישי והסבר ברור לאורך כל הדרך.</p>
+      <div class="ctas reveal">
+        <a class="btn btn--solid" href="tel:+972508876066" data-magnetic>לקביעת פגישה</a>
+        <a class="btn btn--wa" href="https://wa.me/972508876066" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a>
+      </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="h2 reveal">הבנים 14, אשדוד</h2>
-      <p class="lead reveal">בקניון סימול.</p>
+      <p class="eyebrow reveal">הגעה ושעות</p>
+      <h2 id="contact-title" class="h2" data-split>הבנים 14, אשדוד</h2>
+      <p class="lead reveal">בתוך קניון סימול. כניסה נגישה.</p>
+      <p class="opennow reveal" data-now aria-live="polite"></p>
       <a class="contact__phone reveal" href="tel:+972508876066"><bdi dir="ltr">050-887-6066</bdi></a>
       <dl class="facts reveal">
         <div><dt>ראשון, שני, רביעי, חמישי</dt><dd>8:30 עד 20:00</dd></div>
         <div><dt>שלישי</dt><dd>8:30 עד 19:30</dd></div>
-        <div><dt>וואטסאפ</dt><dd><a href="https://wa.me/972508876066">שליחת הודעה</a></dd></div>
+        <div><dt>וואטסאפ</dt><dd><a class="wa-link" href="https://wa.me/972508876066" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שליחת הודעה</a></dd></div>
       </dl>
       <div class="map reveal"><iframe title="מפה: מאיר לנקרי, הבנים 14 אשדוד" src="https://maps.google.com/maps?q=31.7931208,34.6389613&z=16&hl=iw&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>
   </main>
 
-  <footer class="footer"><span>© מאיר לנקרי, משרד עורכי דין, אשדוד</span><a href="#top">חזרה למעלה</a></footer>
+  <footer class="footer-wrap">
+    <div class="footer__xl" aria-hidden="true"><div class="word">מאיר לנקרי</div></div>
+    <div class="footer__cols">
+      <div><h4>המשרד</h4><a href="#clauses">איך עובדים</a><a href="#second">חוות דעת שנייה</a><a href="#faq">שאלות נפוצות</a></div>
+      <div><h4>יצירת קשר</h4><a href="tel:+972508876066"><bdi dir="ltr">050-887-6066</bdi></a><a class="wa-link" href="https://wa.me/972508876066" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a><span>הבנים 14, אשדוד</span></div>
+      <div><h4>מאיר לנקרי</h4><span>© משרד עורכי דין, אשדוד</span><a href="#top">חזרה למעלה ↑</a></div>
+    </div>
+  </footer>
   <nav class="actionbar" aria-label="פעולות מהירות">
     <a href="tel:+972508876066">התקשרו</a>
     <a href="https://www.google.com/maps/search/?api=1&query=31.7931208,34.6389613&query_place_id=ChIJsQpHwGKjAhURfTQafv--AbM" target="_blank" rel="noopener">ניווט</a>
@@ -93,5 +248,8 @@
   <script src="vendor/lenis.min.js"></script>
   <script src="js/hero.js?v=1"></script>
   <script src="js/kit.js?v=1"></script>
+  <script src="js/sections.js?v=1"></script>
+  <script src="js/fx.js?v=1"></script>
+  <script src="js/site.js?v=1"></script>
 </body>
 </html>
